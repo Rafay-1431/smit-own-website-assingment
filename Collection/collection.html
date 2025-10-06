@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-around;
+      background-color: burlywood;
+    }
+
+    .nav2 {
+      display: flex;
+      justify-content: space-around;
+      margin-left: 600px;
+      align-items: center;
+      color: rgb(29, 28, 28);
+      font-size: 20px;
+    }
+
+    .home {
+      margin-right: 60px;
+    }
+
+    .about {
+      margin-right: 60px;
+    }
+
+    .contact {
+      margin-right: 60px;
+    }
+
+    main {
+      margin-top: 1px;
+      background-color: whitesmoke;
+      padding: 40px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    .collection-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .product {
+      background-color: white;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      width: 220px;
+      text-align: center;
+      padding: 15px;
+      transition: all 0.3s ease;
+    }
+
+    .product img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .product:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .product h3 {
+      margin: 15px 0 10px;
+      font-size: 18px;
+    }
+
+    .product p {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .product button {
+      padding: 8px 15px;
+      background-color: burlywood;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .product button:hover {
+      background-color: peru;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav1">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_HJlq2eoCkSLbcz3cJG3EQ5rR4rgi5ewe3A&s"
+        width="70" height="70" alt="">
+    </div>
+    <div class="nav2">
+      <div class="home"><a href="../index.html">Home</a></div>
+      <div class="about"><a href="../about/about.html">About</a></div>
+      <div class="contact"><a href="../contact/contact.html">Contact</a></div>
+      <div class="collection"><a href="collection.html">Collection</a></div>
+    </div>
+  </header>
+
+  <main>
+    <h2>Our Collection</h2>
+    <div class="collection-container">
+      <div class="product">
+        <img src="https://www.nation.com.pk/digital_images/large/2024-09-22/shop-smart-budget-friendly-pakistani-women-clothing-with-ideas-pret-1727005536-7681.jpg" alt="Men Shirt">
+        <h3>Men Shirt</h3>
+        <p>PKR 2,499</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="" alt="Women Dress">
+        <h3>Women Dress</h3>
+        <p>PKR 3,999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://eminence.pk/cdn/shop/files/CopyofDSC04304.jpg?v=1709822023" alt="Kurta">
+        <h3>Kurta</h3>
+        <p>PKR 2,999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/220x250.png?text=Jeans" alt="Jeans">
+        <h3>Jeans</h3>
+        <p>PKR 2,799</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
